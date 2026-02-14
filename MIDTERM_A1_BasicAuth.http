@@ -1,0 +1,6 @@
+@MIDTERM_A1_BasicAuth_HostAddress = http://localhost:5225
+
+GET {{MIDTERM_A1_BasicAuth_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
